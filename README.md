@@ -82,3 +82,11 @@ This is a student practice project using the SauceDemo demo application. Results
 
 - [Postal Code Test Screenshot](BUG-001-01-postal-code-test.png)
 - [Checkout Completed Screenshot](BUG-001-02-checkout-completed.png)
+### BUG-002: Postal Code Length Validation
+
+- [Short Postal Code Test](evidence/BUG-002/BUG-002-01-short-postal-code.png)
+- [Short Code Accepted](evidence/BUG-002/BUG-002-02-short-code-accepted.png)
+- [Long Postal Code Test](evidence/BUG-002/BUG-002-03-long-postal-code.png)
+- [Long Code Accepted](evidence/BUG-002/BUG-002-04-long-code-accepted.png)
+
+**Status:** Needs Requirement Verification
