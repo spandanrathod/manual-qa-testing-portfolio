@@ -68,3 +68,10 @@ Two postal code validation observations require further requirement verification
 ## 8. Final Status
 
 Testing documentation prepared for a beginner Manual QA Testing Portfolio.
+- Total Test Cases: 18
+- Passed: 16
+- Failed: 0
+- Needs Requirement Verification: 2
+- Blocked: 0
+
+**Overall Status:** Completed with 2 observations pending requirement verification.
