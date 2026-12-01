@@ -59,4 +59,9 @@ I am a beginner Manual QA Tester developing practical skills in software testing
 ## Disclaimer
 
 This is a student practice project using the SauceDemo demo application. Results represent recorded learning and testing observations.
+## Evidence
 
+### BUG-001: Postal Code Validation
+
+- Postal code test screenshot
+- Checkout completion screenshot
