@@ -13,6 +13,23 @@ I am a beginner Manual QA Tester developing practical skills in software testing
 
 **Environment:** Windows 11, Brave Browser
 
+## Skills & Tools
+**Testing Skills:**
+- Manual Testing
+- Functional Testing
+- Positive and Negative Testing
+- Boundary Value Analysis
+- Test Case Design
+- Bug Reporting
+- UI Testing
+- Form Validation
+
+**Tools:**
+- GitHub – Test documentation and portfolio management
+- Brave Browser – Web application testing
+- Windows 11 – Testing environment
+- Markdown – Test documentation
+
 ## Testing Activities
 
 - Functional Testing
