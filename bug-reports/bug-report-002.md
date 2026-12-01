@@ -47,3 +47,13 @@ Needs Requirement Verification
 
 ## Notes
 The accepted postal code formats and length requirements need to be confirmed before classifying this observation as a defect.
+
+## Evidence
+
+### Short Postal Code Test (1)
+- [Screenshot 1](BUG-002-01-short-postal-code.png)
+- [Screenshot 2](BUG-002-02-short-code-accepted.png)
+
+### Long Postal Code Test (123456789)
+- [Screenshot 3](BUG-002-03-long-postal-code.png)
+- [Screenshot 4](BUG-002-04-long-code-accepted.png)
