@@ -63,5 +63,5 @@ This is a student practice project using the SauceDemo demo application. Results
 
 ### BUG-001: Postal Code Validation
 
-- Postal code test screenshot
-- Checkout completion screenshot
+- [Postal Code Test Screenshot](BUG-001-01-postal-code-test.png)
+- [Checkout Completed Screenshot](BUG-001-02-checkout-completed.png)
