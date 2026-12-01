@@ -1,38 +1,62 @@
 
 # Manual QA Testing Portfolio
 
-## About Me
-I am a beginner Manual QA Tester learning Software Testing and Quality Assurance.
+Welcome to my Manual Software Testing Portfolio.
 
-I am building practical experience in manual testing, identifying bugs, writing test cases, and documenting test results.
+I am a beginner Manual QA Tester developing practical skills in software testing, test case design, bug reporting, and test documentation.
 
-## Project 1: SauceDemo Website Testing
+## Project: SauceDemo Website Testing
 
-Website: https://www.saucedemo.com/
+**Website:** https://www.saucedemo.com/
 
-### Testing Types
+**Testing Type:** Manual Testing
+
+**Environment:** Windows 11, Brave Browser
+
+## Testing Activities
+
 - Functional Testing
-- Positive Testing
-- Negative Testing
+- Positive and Negative Testing
 - Login Testing
-- Form Validation Testing
 - Cart Functionality Testing
+- Product Sorting
 - Checkout Testing
+- Form Validation
 - Boundary Value Testing
-- UI Testing
-
-## Tools Used
-- Manual Testing
-- Google Chrome
-- Microsoft Excel
-- GitHub
+- Responsive UI Testing
 
 ## Project Documentation
-- Test Cases
-- Bug Reports
-- Test Execution Reports
-- Test Summary Report
 
-## Career Objective
-To develop strong software testing skills and build a career as a Manual QA Tester.
+| Document | Description |
+|---|---|
+| [Test Cases](test-cases/saucedemo-test-cases.md) | 18 documented test cases |
+| [Bug Report](bug-reports/bug-report-001.md) | Postal code validation observation |
+| [Test Summary Report](test-summary-report.md) | Test execution summary and conclusion |
+
+## Test Execution Summary
+
+| Result | Count |
+|---|---:|
+| Total Test Cases | 18 |
+| Passed | 16 |
+| Failed | 0 |
+| Needs Verification | 2 |
+
+## Tools Used
+
+- GitHub
+- Brave Browser
+- Manual Testing
+- Windows 11
+
+## Learning Objectives
+
+- Improve manual testing skills
+- Identify and document software defects
+- Write clear and structured test cases
+- Understand software quality assurance processes
+
+## Disclaimer
+
+This is a student practice project using the SauceDemo demo application. Results represent recorded learning and testing observations.
 
