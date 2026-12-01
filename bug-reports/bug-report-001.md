@@ -2,7 +2,7 @@
 # Bug Report - SauceDemo
 
 ## Bug ID
-BUG-002
+BUG-001
 
 ## Bug Title
 Postal Code Field Accepts Alphabetic Characters
